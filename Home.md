@@ -14,6 +14,8 @@ Here are my initial thoughts for a structure:
    - valuable tools vs. meaningless projects
 3. Create your image (resume, LinkedIn, cover letter, personal website)
 4. Find your people (networking, communities, clubs, events, conferences, Slack channels, consulates)
+   - Meetups
+     - https://www.meetup.com/ReactNYC/events/
 5. Uncover opportunities (job hunting, recruiters, job boards, career fairs)
 6. Land an interview (phone screen, leveraging networks, etc.)
    - When to apply / imposter syndrome
