@@ -10,6 +10,7 @@ Here are my initial thoughts for a structure:
 4. Find your people (networking, communities, clubs, events, conferences, Slack channels, consulates)
 5. Uncover opportunities (job hunting, recruiters, job boards, career fairs)
 6. Land an interview (phone screen, leveraging networks, etc.)
+   - When to apply / imposter syndrome
 7. Ace the interview (whiteboarding problems, behavioral, etc.)
 8. Navigate an offer (knowing your value, negotiation, equity, leveraging multiple offers, etc.)
 9. Being successful
