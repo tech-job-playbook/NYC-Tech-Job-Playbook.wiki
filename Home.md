@@ -4,6 +4,7 @@ Here are my initial thoughts for a structure:
 
 1. Build your base (what to study / extra-curricular)
    - bento.io
+   - https://github.com/P1xt/p1xt-guides
 2. Gain experience (hackathons, classwork, side projects)
 3. Create your image (resume, LinkedIn, cover letter, personal website)
 4. Find your people (networking, communities, clubs, events, conferences, Slack channels, consulates)
