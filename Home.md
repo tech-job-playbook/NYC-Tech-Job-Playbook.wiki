@@ -7,7 +7,9 @@ Here are my initial thoughts for a structure:
    - https://github.com/P1xt/p1xt-guides
    - Bootcamps
      - Codesmith
+     - App Academy
      - Flatiron
+     - General Assembly
 2. Gain experience (hackathons, classwork, side projects)
    - valuable tools vs. meaningless projects
 3. Create your image (resume, LinkedIn, cover letter, personal website)
